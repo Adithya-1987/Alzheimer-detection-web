@@ -1,0 +1,49 @@
+# Dataset folders - exclude large image datasets
+akzimers dataset/
+dataset/train/
+dataset/val/
+dataset/test/
+
+# Keep dataset structure but ignore images
+!dataset/train/.gitkeep
+!dataset/val/.gitkeep
+!dataset/test/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files - exclude large trained models (use Git LFS if needed)
+saved_models/*.keras
+saved_models/*.h5
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak

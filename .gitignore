@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Datasets - exclude large image datasets
+backend/dataset/
+**/dataset/
+*.zip
+
+# Environment variables and keys
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+*.pfx
+**/api/.env
+backend/api/.env
+frontend/.env
+
+# API Keys and secrets
+*secret*
+*SECRET*
+*credentials*
+*CREDENTIALS*
+*.json.key
